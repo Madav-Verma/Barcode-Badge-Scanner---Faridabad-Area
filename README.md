@@ -1,0 +1,1 @@
+# Barcode-Badge-Scanner---Faridabad-Area
